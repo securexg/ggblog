@@ -44,7 +44,7 @@ When the user shares rough notes for a new story:
   - **Preserve the author's voice & flow:** Keep the user's exact words, phrasing, and flow as-is. Only fix grammar and punctuation unless the user explicitly asks to change the structure or flow.
   - **Short paragraphs & bullet points:** Break content into short, scannable paragraphs and use plenty of bullet points.
   - **Bold key terms:** Bold important words and key takeaways whenever focus is needed.
-  - **Visuals & Gemini-created images:** Add as many helpful graphics, inline figures, and Gemini-generated images (saved under `images/<slug>/`) as needed to illustrate the story.
+  - **Visuals & Gemini-created images:** Add as many helpful graphics, inline figures, and Gemini-generated images (saved under `images/<slug>/`) as needed to illustrate the story. Always compress and optimize every image (e.g., `sips -Z 1200 -s formatOptions 70`) so `hero.jpg` stays under **300KB** for fast loading and WhatsApp/social link previews.
   - **Research & clickable references:** Run live web research to verify facts, numbers, and claims, and include clickable reference links for verification.
   - **Mobile-optimized tables:** Keep all comparison tables inside `.wide-block > .table-wrap` with concise columns so they read cleanly on phones.
   - **Zero em-dashes (`—`) or en-dashes (`–`):** Never use em-dashes or en-dashes in user-facing copy; use commas, periods, or colons.
