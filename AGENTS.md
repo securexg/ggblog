@@ -52,3 +52,10 @@ When the user shares rough notes for a new story:
 - **Layout Rules:**
   - Keep `45-75ch` prose width (`--max-prose: 68ch`) and `>= 44px` touch targets on buttons/links.
   - No decorative eyebrow pills above headings, no `border-left` callout stripes, and no emoji icons (use inline SVGs).
+- **Engaging & Lively Article Elements (Use As Needed, Never Forced):**
+  - Never repeat points or ship walls of text; keep every post lively, scannable, and mobile-friendly.
+  - **TL;DR:** Add a concise `<details class="myth-box" open>` summary at the top when it helps fast readers.
+  - **Illustrations:** Add inline editorial illustrations (`.inline-figure`) between sections to break up text and bring key ideas to life.
+  - **Timeline:** Use the responsive `.journey-timeline` (horizontal on desktop, vertical on mobile) whenever the story follows a progression or journey.
+  - **References at the End:** Place verified scientific or factual references in a single collapsible `<details class="myth-box">` at the end of the article (never repeated across sections).
+  - **Other Lively Elements:** Use Do/Don't lists, collapsible myth-vs-fact cards (`.myth-box`), or compact comparison tables whenever the content calls for them.
