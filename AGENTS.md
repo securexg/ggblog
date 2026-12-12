@@ -43,6 +43,8 @@ When the user shares rough notes for a new story:
 - **Copy & Article Writing Rules (Mandatory):**
   - **Preserve the author's voice & flow:** Keep the user's exact words, phrasing, and flow as-is. Do not over-trim or summarize away the author's points, examples, or nuances; keep every topic well-represented, only fixing grammar and punctuation unless the user explicitly asks to change the structure.
   - **Short paragraphs & bullet points:** Break content into short, scannable paragraphs and use plenty of bullet points.
+  - **Depth, subtopics & elaboration:** Write long, detailed, impactful articles. Do not keep posts short or surface-level; elaborate thoroughly on every point, example, and nuance, organized into clear subtopics (`<h2>` and `<h3>` sections) with anchor IDs.
+  - **Table of Contents at the top:** Include a clean, clickable Table of Contents near the top of every new article linking to each major subtopic so readers can scan and jump easily.
   - **Bold key terms:** Bold important words and key takeaways whenever focus is needed.
   - **Visuals & Gemini-created images:** Add as many helpful graphics, inline figures, and Gemini-generated images (saved under `images/<slug>/`) as needed to illustrate the story. Always compress and optimize every image (e.g., `sips -Z 1200 -s formatOptions 70`) so `hero.jpg` stays under **300KB** for fast loading and WhatsApp/social link previews.
   - **Research & clickable references:** Run live web research to verify facts, numbers, and claims, and include clickable reference links for verification.
