@@ -3,7 +3,7 @@
 Use this guide whenever creating, formatting, or scheduling LinkedIn posts from Inklog articles, voice dictations, or trending topics.
 
 ## 1. Post Structure & Copy Rules
-- **Not Text-Heavy, Still Complete:** Keep the post light, airy, and scannable while still covering every major point cleanly.
+- **Substantial Yet Scannable (~180–260 words):** Never make posts too short or surface-level. Include rich context, concrete examples, and practical takeaways while keeping the layout light and airy.
 - **Hook (First 2 Lines):** Short, punchy, 1-2 line opening that stops the scroll. No fluff.
 - **Best Use of Spacing:** Keep paragraphs to 1-2 short lines with blank lines between blocks so readers can breathe.
 - **Best Use of Icons & Unicode Bolds:** Use clean icons + Unicode Bold text for section headers and key phrases (e.g., `💻 𝗧𝗲𝗿𝗺𝗶𝗻𝗮𝗹 + 𝗔𝗜`) — **never** raw Markdown `**bold**` asterisks, since LinkedIn does not render Markdown.
