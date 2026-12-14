@@ -2,8 +2,8 @@ name: LinkedIn Post Scheduler
 
 on:
   schedule:
-    # Runs daily at 06:00 UTC (11:30 AM IST)
-    - cron: '0 6 * * *'
+    # Runs daily around 04:20 UTC (~9:50-10:00 AM IST, peak LinkedIn morning window)
+    - cron: '20 4 * * *'
   workflow_dispatch:
     inputs:
       slug:
