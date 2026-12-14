@@ -1,0 +1,44 @@
+name: LinkedIn Post Scheduler
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC (11:30 AM IST)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Optional folder name in linkedin-queue/ to publish immediately'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  publish-due-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish due LinkedIn posts
+        env:
+          LINKEDIN_AUTH: ${{ secrets.LINKEDIN_AUTH }}
+          FORCE_SLUG: ${{ github.event.inputs.slug }}
+        run: python3 scripts/publish_next_queued.py
+
+      - name: Archive published posts
+        run: |
+          if [[ -n "$(git status --porcelain linkedin-queue)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.com"
+            git add linkedin-queue
+            git commit -m "Archive published LinkedIn post"
+            git pull --rebase origin main
+            git push origin main
+          fi
