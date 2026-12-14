@@ -1,0 +1,26 @@
+Most early projects do not fail because the architecture could not scale to 10 million users.
+They fail because nobody used version one.
+
+Yet every week, builders spend months setting up Kubernetes clusters, event buses, and 6 microservices for an app that has 12 users.
+
+It feels like serious engineering.
+In reality, it is just fear of launching disguised as technical perfection.
+
+Here is what happens when you 𝗼𝘃𝗲𝗿-𝗲𝗻𝗴𝗶𝗻𝗲𝗲𝗿 𝘁𝗼𝗼 𝗲𝗮𝗿𝗹𝘆:
+
+🧱 𝗧𝗵𝗲 𝗖𝗼𝗺𝗽𝗹𝗲𝘅𝗶𝘁𝘆 𝗧𝗮𝘅
+• Every simple feature change now touches 4 services and 3 config files.
+• You spend weekends debugging infrastructure instead of talking to real users.
+• Onboarding or handing off the codebase becomes painful from day one.
+
+⚡ 𝗪𝗵𝗮𝘁 𝗔𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝗦𝗵𝗶𝗽𝘀
+• One clean backend, one solid database, and zero premature abstractions.
+• Simple, readable code that you can change in 10 minutes when users tell you what they actually want.
+• Solve scale problems when traffic forces you to, not in your imagination.
+
+You can always refactor a product that has paying customers.
+You cannot refactor a masterpiece that never launched.
+
+👇 What is the most over-engineered setup you have ever seen for a tiny project?
+
+#SoftwareEngineering #Startups #Architecture #MVP #BuildInPublic #Coding
