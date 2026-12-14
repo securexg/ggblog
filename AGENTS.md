@@ -24,6 +24,7 @@ After deploying, verify both `https://inklog.pages.dev/` and the new `/posts/<sl
 - `posts/<slug>.html` — Individual story pages (use `posts/keeping-a-simple-notebook.html` as the structural template).
 - `style.css` — Shared design system and responsive layout.
 - `favicon.svg` — Site favicon at root.
+- `LINKEDIN_GUIDE.md` — Mandatory formatting, graphic, and GitHub Actions scheduling rules for all LinkedIn posts.
 
 ## Adding a New Article
 When the user shares rough notes for a new story:
