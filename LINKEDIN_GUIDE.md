@@ -6,7 +6,7 @@ Use this guide whenever creating, formatting, or scheduling LinkedIn posts from 
 - **Substantial Yet Scannable (~180–260 words):** Never make posts too short or surface-level. Include rich context, concrete examples, and practical takeaways while keeping the layout light and airy.
 - **Hook (First 2 Lines):** Short, punchy, 1-2 line opening that stops the scroll. No fluff.
 - **Best Use of Spacing:** Keep paragraphs to 1-2 short lines with blank lines between blocks so readers can breathe.
-- **Best Use of Icons & Unicode Bolds:** Use clean icons + Unicode Bold text for section headers and key phrases (e.g., `💻 𝗧𝗲𝗿𝗺𝗶𝗻𝗮𝗹 + 𝗔𝗜`) — **never** raw Markdown `**bold**` asterisks, since LinkedIn does not render Markdown.
+- **Clean Markers & Unicode Bolds:** Use clean numbered markers (`01.`, `02.`, `03.`) and `•` with Unicode Bold text for section headers and key phrases (e.g., `01. 𝗥𝗲𝗹𝗲𝗻𝘁𝗹𝗲𝘀𝘀 𝗨𝗽𝗴𝗿𝗮𝗱𝗲𝘀`). Avoid kiddish/decorative emojis, and **never** use raw Markdown `**bold**` asterisks since LinkedIn does not render Markdown.
 - **Best Use of Bullet Points:** Every bullet (`•` or `1️⃣`) must sit on its own new line. Keep each bullet crisp and practical.
 - **Trending Natural Keywords:** Weave in relevant, high-discovery industry keywords naturally and spaciously (without keyword stuffing).
 - **No Clothing/Outfit Examples:** Avoid using wardrobe/outfit examples; keep examples universal (food, workspace, tools, focus, business, mindset).
@@ -15,7 +15,7 @@ Use this guide whenever creating, formatting, or scheduling LinkedIn posts from 
 - **Native Reach:** Prefer native text + image posts over external link cards unless explicitly sharing a blog link.
 
 ## 2. Graphic & Visual Guidelines
-- **One Strong Heading + One Rich Graphic:** Every LinkedIn image should have **one strong, punchy heading** (`Satoshi`) paired with **one rich editorial illustration or clean visual graphic**. Never clutter the image with heavy text slabs or paragraphs.
+- **One Strong Heading + One Rich Graphic:** Every LinkedIn image should have **one strong, punchy heading** (`Satoshi`) paired with **one rich visual**. Whenever a post references real brands, tools, or public figures, use **real official logos and real photos** instead of generic AI illustrations so the feed never looks like AI slop.
 - **Match Inklog Typography:** Use `Satoshi` for headings, `Inter` for body/subtitles, and `JetBrains Mono` for kickers/labels.
 - **Palette:** Warm canvas (`#FAF9F6`), deep charcoal (`#141413`), muted ink (`#4A4A48`), subtle border (`#E5E4DF`), and muted teal (`#0F766E`) / terracotta (`#C83E37`) accents.
 - **Format:** 1200x1200 square JPEG under 300KB for crisp mobile feed rendering.
