@@ -14,15 +14,21 @@ Use this guide whenever creating, formatting, or scheduling LinkedIn posts from 
 - **CTA & Hashtags:** End with 1 genuine question for engagement + 4-6 relevant, high-reach hashtags.
 - **Native Reach:** Prefer native text + image posts over external link cards unless explicitly sharing a blog link.
 
-## 2. Graphic & Visual Guidelines
-- **One Strong Heading + One Rich Graphic:** Every LinkedIn image should have **one strong, punchy heading** (`Satoshi`) paired with **one rich visual**. Whenever a post references real brands, tools, or public figures, use **real official logos and real photos** instead of generic AI illustrations so the feed never looks like AI slop.
-- **Match Inklog Typography:** Use `Satoshi` for headings, `Inter` for body/subtitles, and `JetBrains Mono` for kickers/labels.
-- **Palette:** Warm canvas (`#FAF9F6`), deep charcoal (`#141413`), muted ink (`#4A4A48`), subtle border (`#E5E4DF`), and muted teal (`#0F766E`) / terracotta (`#C83E37`) accents.
-- **Format:** 1200x1200 square JPEG under 300KB for crisp mobile feed rendering.
+## 2. Graphic & Visual Guidelines (Signature Anti-AI-Slop System)
+- **One Strong Heading + Miniaturized Visual Summary:** Every LinkedIn graphic should act as a **saveable, minimized visual version** of the post, pairing **one punchy heading** (`Satoshi`) with structured visual data or real assets.
+- **Starting Feb 07, 2027 Batch (Rotate Across 4 Distinct Layouts):**
+  1. **Cheat-Sheet Matrix:** 3-column table (`Tool | Role | Cost`) with real official logos and compact pill badges (`Free`, `$20/mo`).
+  2. **Ecosystem / Moat Map:** Horizontal rows on warm subtle dot-grid paper showing real app icons, grouped capability chips, and tiny 3-block strength bars (`Speed · Cost · Control`).
+  3. **Delta Bar Chart:** Side-by-side comparison bars (e.g., *Before vs. After* or *2025 vs. 2026*) with tabular numerals and `+` / `-` delta badges.
+  4. **Real Photo Headline Card:** Public-domain portrait or real photo + dark bottom gradient + 1 crisp headline takeaway.
+- **Real Assets Only:** Whenever a post references real brands, tools, or public figures, use **real official SVG/PNG logos and real photos** instead of generic AI illustrations.
+- **Signature Canvas & Typography:** Warm cream (`#FAF9F6`) with optional subtle dot-grid/graph-paper texture, `Satoshi` (headings), `Inter` (rows/labels), and `JetBrains Mono` (numbers, deltas, dates, tabular numerals).
+- **Palette:** Charcoal (`#141413`), muted ink (`#4A4A48`), subtle border (`#E5E4DF`), muted teal (`#0F766E`), and terracotta (`#C83E37`) for costs, warnings, or trade-offs.
+- **Format:** 1200x1200 square JPEG under **300KB** for crisp mobile feed rendering.
 
 ## 3. Publishing & Scheduling
-- **Queue Structure:** Save each queued post in `linkedin-queue/<slug>/` with `post.txt`, `image.jpg`, and `schedule.txt` (`YYYY-MM-DD` in IST).
-- **GitHub Actions Cron:** `.github/workflows/linkedin-scheduler.yml` runs daily around **10:00 AM IST** (`20 4 * * *` UTC), publishes any due folder using `LINKEDIN_AUTH` secret, and archives it to `linkedin-queue/posted/`.
+- **Queue Structure:** Save each queued post in `linkedin-queue/<slug>/` with `post.txt`, `image.jpg`, and `schedule.txt` (`YYYY-MM-DD HH:MM` in IST, varied natural daytime times).
+- **GitHub Actions Cron:** `.github/workflows/linkedin-scheduler.yml` runs every 30 minutes during daytime IST (`*/30 3-14 * * *` UTC), publishes any due folder using the `LINKEDIN_AUTH` GitHub Secret (60-day OAuth token; refresh around day 55–60), and archives it to `linkedin-queue/posted/`.
 - **Publish Manually:**
   ```bash
   python3 /Users/gaurav/Documents/Webs/blog/scripts/linkedin_post.py --file <post.txt> --image <graphic.jpg>
