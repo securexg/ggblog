@@ -22,13 +22,15 @@ Use this guide whenever creating, formatting, or scheduling LinkedIn posts from 
   3. **Delta Bar Chart:** Side-by-side comparison bars (e.g., *Before vs. After* or *2025 vs. 2026*) with tabular numerals and `+` / `-` delta badges.
   4. **Real Photo Headline Card:** Public-domain portrait or real photo + dark bottom gradient + 1 crisp headline takeaway.
 - **Real Assets Only:** Whenever a post references real brands, tools, or public figures, use **real official SVG/PNG logos and real photos** instead of generic AI illustrations.
-- **Signature Canvas & Typography:** Warm cream (`#FAF9F6`) with optional subtle dot-grid/graph-paper texture, `Satoshi` (headings), `Inter` (rows/labels), and `JetBrains Mono` (numbers, deltas, dates, tabular numerals).
+- **Signature Canvas & Typography:** Warm cream (`#FAF9F6`) with subtle dot-grid/graph-paper texture (`radial-gradient(#DFDDD5 1.3px, transparent 1.3px)`, `24px 24px`), `Satoshi` (headings), `Inter` (rows/labels), `JetBrains Mono` (numbers, deltas, dates, tabular numerals), and **`Caveat`** (handwritten human accents for small labels, captions, and bottom notes — always add a bit of extra `word-spacing`, e.g., `0.08em–0.12em`, so words breathe cleanly).
 - **Palette:** Charcoal (`#141413`), muted ink (`#4A4A48`), subtle border (`#E5E4DF`), muted teal (`#0F766E`), and terracotta (`#C83E37`) for costs, warnings, or trade-offs.
-- **Format:** 1200x1200 square JPEG under **300KB** for crisp mobile feed rendering.
+- **Format & Rendering:** 1200x1200 square JPEG under **300KB**. Render HTML cards headlessly via Brave Browser Nightly (`/Applications/Brave Browser Nightly.app/Contents/MacOS/Brave Browser Nightly --headless --disable-gpu --virtual-time-budget=5000 --screenshot=... --window-size=1200,1200`) and compress with `sips`.
+- **Private Review Preview:** Keep `https://inklog-li-review-1214.surge.sh` (PIN: `1234`) updated with queued posts sorted **latest first**.
 
 ## 3. Publishing & Scheduling
 - **Queue Structure:** Save each queued post in `linkedin-queue/<slug>/` with `post.txt`, `image.jpg`, and `schedule.txt` (`YYYY-MM-DD HH:MM` in IST, varied natural daytime times).
-- **GitHub Actions Cron:** `.github/workflows/linkedin-scheduler.yml` runs every 30 minutes during daytime IST (`*/30 3-14 * * *` UTC), publishes any due folder using the `LINKEDIN_AUTH` GitHub Secret (60-day OAuth token; refresh around day 55–60), and archives it to `linkedin-queue/posted/`.
+- **Current Queue Status (as of Dec 22, 2026):** Scheduled alternate days through **Feb 05, 2027** (23 posts queued after Dec 15, 17, 19, 21 archived in `linkedin-queue/posted/`). Next batch starts **Feb 07, 2027**.
+- **GitHub Actions Cron:** `.github/workflows/linkedin-scheduler.yml` runs every 30 minutes during daytime IST (`*/30 3-14 * * *` UTC), publishes any due folder using the `LINKEDIN_AUTH` GitHub Secret (60-day OAuth token created Dec 14, 2026; refresh around **Feb 10–12, 2027**), and archives it to `linkedin-queue/posted/`.
 - **Publish Manually:**
   ```bash
   python3 /Users/gaurav/Documents/Webs/blog/scripts/linkedin_post.py --file <post.txt> --image <graphic.jpg>
