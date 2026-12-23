@@ -1,0 +1,16 @@
+
+# added when pushing to private GitHub
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+dist/
+build/
+.next/
+.astro/
+.dart_tool/
+.nx/
+__pycache__/
+.DS_Store
+*.log
